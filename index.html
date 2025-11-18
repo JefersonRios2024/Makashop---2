@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Makashop | Tu tienda online</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#ofertas">Ofertas</a></li>
+        <li><a href="#pedido">Pedido</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- INICIO -->
+  <section id="inicio" class="hero">
+    <div class="hero-inner">
+      <h1>Bienvenido a <strong>Makashop</strong> 🛍️</h1>
+      <p>¡Bienvenido a Makashop!
+
+Descubre la comodidad de encontrar todo lo que necesitas en un solo lugar. En Makashop, hemos seleccionado cuidadosamente productos de alta calidad para ofrecerte una experiencia de compra en línea sencilla, rápida y, sobre todo, elegante. Prepárate para enamorarte de nuestros productos.
+
+¡Explora hoy y encuentra tu próximo favorito!</p>
+    </div>
+  </section>
+
+  <!-- OFERTAS / PRODUCTOS -->
+<section id="ofertas">
+  <h2>🛒 Ofertas y Categorías</h2>
+  <p class="subtitle">Selecciona un producto para agregarlo al carrito. Cuando quieras, finaliza la compra por WhatsApp.</p>
+
+  <div class="categorias">
+
+    <!-- PRODUCTO 1 -->
+    <div class="card">
+      <img src="Referentes de macashop/ropa hombre.png" alt="Camiseta Hombre">
+      <h3>Camiseta Hombre</h3>
+      <p class="precio">$40.000</p>
+
+      <!-- OPCIÓN A: Talla - Color - Cantidad -->
+      <label>Talla:</label>
+      <select id="talla1">
+        <option>S</option>
+        <option>M</option>
+        <option>L</option>
+        <option>XL</option>
+      </select>
+
+      <label>Color:</label>
+      <select id="color1">
+        <option>Negro</option>
+        <option>Blanco</option>
+        <option>Azul</option>
+      </select>
+
+      <label>Cantidad:</label>
+      <input id="cantidad1" type="number" value="1" min="1">
+
+      <button onclick="agregarCarrito('Camiseta Hombre', 40000, 'talla1', 'color1', 'cantidad1')">Agregar al carrito</button>
+    </div>
+
+    <!-- PRODUCTO 2 -->
+    <div class="card">
+      <img src="Referentes de macashop/ropa mujer.png" alt="Blusa Mujer">
+      <h3>Blusa Mujer</h3>
+      <p class="precio">$35.000</p>
+
+      <label>Talla:</label>
+      <select id="talla2">
+        <option>S</option>
+        <option>M</option>
+        <option>L</option>
+      </select>
+
+      <label>Color:</label>
+      <select id="color2">
+        <option>Rojo</option>
+        <option>Blanco</option>
+        <option>Negro</option>
+      </select>
+
+      <label>Cantidad:</label>
+      <input id="cantidad2" type="number" value="1" min="1">
+
+      <button onclick="agregarCarrito('Blusa Mujer', 35000, 'talla2', 'color2', 'cantidad2')">Agregar al carrito</button>
+    </div>
+
+    <!-- PRODUCTO 3 -->
+    <div class="card">
+      <img src="Referentes de macashop/audifonos.png" alt="Audífonos">
+      <h3>Audífonos Bluetooth</h3>
+      <p class="precio">$80.000</p>
+
+      <label>Talla:</label>
+      <select id="talla3">
+        <option>Único</option>
+      </select>
+
+      <label>Color:</label>
+      <select id="color3">
+        <option>Negro</option>
+        <option>Blanco</option>
+      </select>
+
+      <label>Cantidad:</label>
+      <input id="cantidad3" type="number" value="1" min="1">
+
+      <button onclick="agregarCarrito('Audífonos Bluetooth', 80000, 'talla3', 'color3', 'cantidad3')">Agregar al carrito</button>
+    </div>
+
+    <!-- PRODUCTO 4 -->
+    <div class="card">
+      <img src="Referentes de macashop/gafas de sol.png" alt="Gafas de Sol">
+      <h3>Gafas de Sol</h3>
+      <p class="precio">$25.000</p>
+
+      <label>Talla:</label>
+      <select id="talla4">
+        <option>Único</option>
+      </select>
+
+      <label>Color:</label>
+      <select id="color4">
+        <option>Negro</option>
+        <option>Marrón</option>
+      </select>
+
+      <label>Cantidad:</label>
+      <input id="cantidad4" type="number" value="1" min="1">
+
+      <button onclick="agregarCarrito('Gafas de Sol', 25000, 'talla4', 'color4', 'cantidad4')">Agregar al carrito</button>
+    </div>
+
+    <!-- PRODUCTO 5 -->
+    <div class="card">
+      <img src="Referentes de macashop/Gemini_Generated_Image_wp9r3qwp9r3qwp9r (1).png" alt="Kit Belleza">
+      <h3>Kit de Belleza</h3>
+      <p class="precio">$55.000</p>
+
+      <label>Talla:</label>
+      <select id="talla5">
+        <option>Único</option>
+      </select>
+
+      <label>Color:</label>
+      <select id="color5">
+        <option>Rosado</option>
+        <option>Beige</option>
+      </select>
+
+      <label>Cantidad:</label>
+      <input id="cantidad5" type="number" value="1" min="1">
+
+      <button onclick="agregarCarrito('Kit de Belleza', 55000, 'talla5', 'color5', 'cantidad5')">Agregar al carrito</button>
+    </div>
+
+    <!-- PRODUCTO 6 -->
+    <div class="card">
+      <img src="Referentes de macashop/producto de cocina.png" alt="Hogar">
+      <h3>Accesorios para el hogar</h3>
+      <p class="precio">$65.000</p>
+
+      <label>Talla:</label>
+      <select id="talla6">
+        <option>Único</option>
+      </select>
+
+      <label>Color:</label>
+      <select id="color6">
+        <option>Beige</option>
+        <option>Gris</option>
+      </select>
+
+      <label>Cantidad:</label>
+      <input id="cantidad6" type="number" value="1" min="1">
+
+      <button onclick="agregarCarrito('Accesorios para el hogar', 65000, 'talla6', 'color6', 'cantidad6')">Agregar al carrito</button>
+    </div>
+
+    <!-- PRODUCTO 7 -->
+    <div class="card">
+      <img src="Referentes de macashop/producto para adelgazar.png" alt="Accesorios para adelgazar">
+      <h3>Accesorios para adelgazar</h3>
+      <p class="precio">$45.000</p>
+
+      <label>Talla:</label>
+      <select id="talla7">
+        <option>Único</option>
+      </select>
+
+      <label>Color:</label>
+      <select id="color7">
+        <option>Negro</option>
+        <option>Verde</option>
+      </select>
+
+      <label>Cantidad:</label>
+      <input id="cantidad7" type="number" value="1" min="1">
+
+      <button onclick="agregarCarrito('Accesorios para adelgazar', 45000, 'talla7', 'color7', 'cantidad7')">Agregar al carrito</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- FORMULARIO DE PEDIDO -->
+<section id="pedido">
+  <h2>📝 Hacer Pedido Manual</h2>
+
+  <form id="formPedido" class="formulario">
+    <input type="text" id="nombre" placeholder="Tu nombre completo" required>
+    <input type="tel" id="telefono" placeholder="Tu WhatsApp" required>
+    <textarea id="detalle" placeholder="Describe tu pedido" required></textarea>
+    <button type="submit">Enviar pedido por WhatsApp</button>
+  </form>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <h2>📞 Contáctanos</h2>
+
+  <div class="contacto-redes">
+    <a href="https://wa.me/573142235088" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+    </a>
+    <a href="https://www.tiktok.com/@lilivar2005" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/3046/3046120.png">
+    </a>
+  </div>
+</section>
+
+<!-- CARRITO -->
+<div id="carrito">
+  <div class="carrito-header">
+    <h3>🛒 Carrito</h3>
+    <button class="vaciar" onclick="vaciarCarrito()">Vaciar</button>
+  </div>
+
+  <ul id="listaCarrito"></ul>
+
+  <p class="total">Total: <span id="total">0</span></p>
+
+  <button class="finalizar" onclick="finalizarCompra()">Finalizar compra</button>
+</div>
+
+<!-- WA FLOAT -->
+<a class="whatsapp-float" href="https://wa.me/573142235088" target="_blank">
+  <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+</a>
+
+<script>
+/* CARRITO con OPCIÓN A */
+let carrito = [];
+let total = 0;
+
+function agregarCarrito(nombre, precio, idTalla, idColor, idCantidad) {
+  const talla = document.getElementById(idTalla).value;
+  const color = document.getElementById(idColor).value;
+  const cantidad = parseInt(document.getElementById(idCantidad).value) || 1;
+
+  const clave = `${nombre}__${talla}__${color}`;
+
+  const idx = carrito.findIndex(i => i.clave === clave);
+
+  if (idx > -1) {
+    carrito[idx].cantidad += cantidad;
+    carrito[idx].subtotal = carrito[idx].cantidad * carrito[idx].precio;
+  } else {
+    carrito.push({
+      clave,
+      nombre,
+      precio,
+      talla,
+      color,
+      cantidad,
+      subtotal: precio * cantidad
+    });
+  }
+
+  calcularTotal();
+  renderCarrito();
+}
+
+function calcularTotal() {
+  total = carrito.reduce((acc, item) => acc + item.subtotal, 0);
+}
+
+function renderCarrito() {
+  const lista = document.getElementById('listaCarrito');
+  lista.innerHTML = '';
+
+  if (carrito.length === 0) {
+    lista.innerHTML = '<li>Tu carrito está vacío</li>';
+  } else {
+    carrito.forEach((item, index) => {
+      lista.innerHTML += `
+        <li class="item-carrito">
+          <div>
+            <strong>${item.nombre}</strong><br>
+            Talla: ${item.talla} · Color: ${item.color}<br>
+            Cantidad: ${item.cantidad}
+          </div>
+
+          <div>
+            <div>Subtotal: $${item.subtotal.toLocaleString()}</div>
+            <button onclick="cambiarCantidad(${index}, -1)">-</button>
+            <button onclick="cambiarCantidad(${index}, 1)">+</button>
+            <button onclick="eliminarItem(${index})">Eliminar</button>
+          </div>
+        </li>
+      `;
+    });
+  }
+
+  document.getElementById('total').textContent = total.toLocaleString();
+}
+
+function cambiarCantidad(i, delta) {
+  carrito[i].cantidad += delta;
+  if (carrito[i].cantidad <= 0) carrito.splice(i, 1);
+  else carrito[i].subtotal = carrito[i].cantidad * carrito[i].precio;
+  calcularTotal();
+  renderCarrito();
+}
+
+function eliminarItem(i) {
+  carrito.splice(i, 1);
+  calcularTotal();
+  renderCarrito();
+}
+
+function vaciarCarrito() {
+  carrito = [];
+  calcularTotal();
+  renderCarrito();
+}
+
+function finalizarCompra() {
+  if (carrito.length === 0) return alert('Tu carrito está vacío');
+
+  let mensaje = 'Hola, quiero realizar este pedido:%0A%0A';
+  carrito.forEach(item => {
+    mensaje += `• ${item.nombre} (Talla: ${item.talla}, Color: ${item.color}) x${item.cantidad} - $${item.subtotal.toLocaleString()}%0A`;
+  });
+  mensaje += `%0ATotal: $${total.toLocaleString()}`;
+
+  window.open(`https://wa.me/573142235088?text=${mensaje}`);
+}
+
+/* FORMULARIO */
+document.getElementById('formPedido').addEventListener('submit', function(e) {
+  e.preventDefault();
+
+  const nombre = document.getElementById('nombre').value;
+  const telefono = document.getElementById('telefono').value;
+  const detalle = document.getElementById('detalle').value;
+
+  const mensaje = encodeURIComponent(
+    `Hola, soy ${nombre}\nMi número es: ${telefono}\nMi pedido:\n${detalle}`
+  );
+
+  window.open(`https://wa.me/573142235088?text=${mensaje}`);
+});
+</script>
+
+</body>
+</html>
